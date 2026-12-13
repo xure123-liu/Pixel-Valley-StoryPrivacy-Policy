@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Privacy Policy for Pixel Valley Story, an offline single-player farming and town-building simulation game." />
+  <title>Privacy Policy — Pixel Valley Story</title>
+  <style>
+    :root {
+      --ink: #2a2540;
+      --ink-soft: #514a6b;
+      --paper: #ffffff;
+      --paper-alt: #f7f5fb;
+      --brand: #241c45;
+      --brand-2: #3a2c6d;
+      --gold: #caa64a;
+      --gold-light: #e8c76f;
+      --line: #e6e1f0;
+      --shadow: 0 10px 30px rgba(36, 28, 69, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: var(--paper-alt);
+      line-height: 1.75;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(1.5px 1.5px at 12% 22%, rgba(255,255,255,.55) 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 78% 16%, rgba(255,255,255,.45) 50%, transparent 51%),
+        radial-gradient(2px 2px at 60% 70%, rgba(255,255,255,.35) 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 32% 82%, rgba(255,255,255,.4) 50%, transparent 51%),
+        radial-gradient(1.5px 1.5px at 90% 60%, rgba(255,255,255,.35) 50%, transparent 51%),
+        linear-gradient(150deg, #1c1538 0%, var(--brand) 45%, var(--brand-2) 100%);
+      color: #f7f0dc;
+      padding: 72px 24px 64px;
+      text-align: center;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 4px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+    }
+
+    .brand-mark .dot {
+      width: 9px; height: 9px;
+      background: var(--gold-light);
+      box-shadow: 0 0 0 3px rgba(232, 199, 111, .18);
+      border-radius: 2px;
+      transform: rotate(45deg);
+    }
+
+    .hero h1 {
+      margin: 18px 0 12px;
+      font-size: clamp(32px, 6vw, 52px);
+      line-height: 1.15;
+      letter-spacing: -.02em;
+      color: #fffaf0;
+    }
+
+    .hero p {
+      margin: 0 auto;
+      max-width: 620px;
+      font-size: 16px;
+      color: #d9cfae;
+    }
+
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+      padding: 32px 34px;
+      margin-bottom: 22px;
+    }
+
+    .intro {
+      border-top: 4px solid var(--gold);
+    }
+
+    .intro p { margin: 0; color: var(--ink-soft); }
+
+    .toc h2 {
+      margin: 0 0 14px;
+      font-size: 15px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--brand);
+    }
+
+    .toc ol {
+      margin: 0;
+      padding-left: 0;
+      list-style: none;
+      columns: 2;
+      column-gap: 28px;
+    }
+
+    .toc li {
+      break-inside: avoid;
+      margin-bottom: 8px;
+    }
+
+    .toc a {
+      color: var(--ink-soft);
+      text-decoration: none;
+      font-size: 14.5px;
+      display: inline-block;
+      border-bottom: 1px solid transparent;
+    }
+
+    .toc a:hover { color: var(--brand); border-bottom-color: var(--gold); }
+
+    section { scroll-margin-top: 20px; }
+
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      margin: 0 0 14px;
+    }
+
+    .num {
+      flex: none;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--gold);
+      background: rgba(202, 166, 74, .12);
+      border-radius: 7px;
+      padding: 3px 9px;
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 21px;
+      line-height: 1.3;
+      color: var(--brand);
+    }
+
+    .card p { margin: 0 0 14px; color: var(--ink-soft); }
+    .card p:last-child { margin-bottom: 0; }
+
+    .card ul { margin: 0 0 14px; padding-left: 20px; color: var(--ink-soft); }
+    .card li { margin-bottom: 8px; }
+    .card li::marker { color: var(--gold); }
+
+    strong { color: var(--ink); }
+
+    .note {
+      background: var(--paper-alt);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      font-size: 14.5px;
+      color: var(--ink-soft);
+    }
+
+    .subhead {
+      font-weight: 700;
+      color: var(--ink);
+      margin: 18px 0 6px;
+      font-size: 15.5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px 48px;
+      color: var(--ink-soft);
+      font-size: 14px;
+    }
+
+    footer .mail {
+      display: inline-block;
+      margin-top: 8px;
+      font-weight: 700;
+      color: var(--brand);
+      text-decoration: none;
+      border-bottom: 2px solid var(--gold);
+    }
+
+    @media (max-width: 620px) {
+      .hero { padding: 52px 20px 44px; }
+      .card { padding: 24px 20px; }
+      .toc ol { columns: 1; }
+    }
+
+    @media print {
+      body { background: #fff; font-size: 12px; }
+      .hero { background: #1c1538 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .card { box-shadow: none; break-inside: avoid; }
+      .toc { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="brand-mark"><span class="dot"></span> Pixel Valley Story</div>
+    <h1>Privacy Policy</h1>
+  </header>
+
+  <main class="wrap">
+
+    <div class="card intro">
+      <p><strong>Pixel Valley Story</strong> (the "App") is an offline, single-player pixel-art farming and town-building simulation. It is designed so that your game data stays on your device: the App does not require an account, does not operate its own servers, and does not send your gameplay data to us. This policy describes what information exists, where it is kept, and the choices available to you.</p>
+    </div>
+
+    <nav class="card toc" aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#collect">Information We Store</a></li>
+        <li><a href="#not-collect">Information We Do Not Collect</a></li>
+        <li><a href="#use">How Information Is Used</a></li>
+        <li><a href="#storage">Data Storage and Security</a></li>
+        <li><a href="#sharing">Sharing and Disclosure</a></li>
+        <li><a href="#third-party">Third-Party Services</a></li>
+        <li><a href="#subscriptions">Subscriptions</a></li>
+        <li><a href="#advertising">Advertising</a></li>
+        <li><a href="#rights">Your Choices and Rights</a></li>
+        <li><a href="#retention">Data Retention</a></li>
+        <li><a href="#children">Children's Privacy</a></li>
+        <li><a href="#regional">Regional Privacy Rights</a></li>
+        <li><a href="#changes">Changes to This Policy</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ol>
+    </nav>
+
+    <section class="card" id="collect">
+      <div class="section-head"><span class="num">01</span><h2>Information We Store</h2></div>
+      <p>The App does not ask you to register and does not collect personal identifiers such as your name, email address, or phone number. The information it stores is kept locally on your device and includes:</p>
+      <ul>
+        <li><strong>Game saves</strong> — your world, buildings, resources, progress, and in-game settings, stored in the device's local database.</li>
+        <li><strong>Preferences</strong> — your chosen language, onboarding status, and feature-unlock timestamps, stored in local browser-style storage.</li>
+        <li><strong>Subscription status</strong> — a cached flag indicating whether paid features are unlocked, stored in device preferences so the App works offline.</li>
+      </ul>
+      <p class="note">These records remain on your device. They are not uploaded to any server controlled by us.</p>
+    </section>
+
+    <section class="card" id="not-collect">
+      <div class="section-head"><span class="num">02</span><h2>Information We Do Not Collect</h2></div>
+      <ul>
+        <li>No account, profile, or login credentials.</li>
+        <li>No precise location or background location tracking.</li>
+        <li>No access to your contacts, photos, camera, or microphone.</li>
+        <li>No advertising identifier collected or used by us.</li>
+        <li>No personal data sent to our own analytics or crash-reporting servers.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="use">
+      <div class="section-head"><span class="num">03</span><h2>How Information Is Used</h2></div>
+      <p>Local information is used only to operate the App: to save and restore your progress, remember your language and settings, and determine whether paid features are unlocked. We do not use this information for profiling, targeted advertising, or any purpose on systems that we operate.</p>
+    </section>
+
+    <section class="card" id="storage">
+      <div class="section-head"><span class="num">04</span><h2>Data Storage and Security</h2></div>
+      <p>All game data is stored on your device using standard local storage mechanisms provided by the operating system and the embedded web view. The App does not transmit this data to a remote server, so it is not exposed to network transmission risks from our side.</p>
+      <p>Because data lives locally, keeping your device and its passcode secure helps protect your saves. You can export a backup of your game from within the App and manage or delete individual save slots through the in-game save menu.</p>
+    </section>
+
+    <section class="card" id="sharing">
+      <div class="section-head"><span class="num">05</span><h2>Sharing and Disclosure</h2></div>
+      <p>We do not sell, rent, or share your personal data with third parties for marketing purposes, and we do not operate our own analytics or advertising servers. The only external parties involved are the app store that processes purchases and, if shown, an advertising provider — each acting under its own privacy policy as described below.</p>
+    </section>
+
+    <section class="card" id="third-party">
+      <div class="section-head"><span class="num">06</span><h2>Third-Party Services</h2></div>
+      <p class="subhead">App Stores</p>
+      <p>Subscriptions are purchased and managed through the app store on your device (the Apple App Store or Google Play). The store processes your payment and manages your account under its own privacy policy. We do not receive or store your payment card details, billing address, or store account credentials.</p>
+      <p class="subhead">Advertising Providers</p>
+      <p>Where the App offers rewarded video ads, a third-party advertising provider may process limited device information — such as an advertising identifier, IP address, or device type — to deliver and measure ads, subject to that provider's privacy policy. Any such processing is governed by the advertising provider and the app store's privacy rules, not by data stored on our own servers.</p>
+    </section>
+
+    <section class="card" id="subscriptions">
+      <div class="section-head"><span class="num">07</span><h2>Subscriptions</h2></div>
+      <p>The App offers an optional auto-renewable subscription ("Pro") that unlocks the content workshop, batch building, and an ad-free experience. Purchases and renewals are handled entirely by the app store. You can manage or cancel a subscription at any time in your app store account settings. We do not access your payment information.</p>
+    </section>
+
+    <section class="card" id="advertising">
+      <div class="section-head"><span class="num">08</span><h2>Advertising</h2></div>
+      <p>Rewarded video ads, where available, are strictly optional. You may choose to watch an ad in exchange for a temporary Pro preview, but you are never required to watch ads to enjoy the core game. Whether an ad was watched and any resulting temporary unlock are recorded locally on your device.</p>
+    </section>
+
+    <section class="card" id="rights">
+      <div class="section-head"><span class="num">09</span><h2>Your Choices and Rights</h2></div>
+      <ul>
+        <li><strong>Manage or delete data</strong> — use the in-game save menu to delete saves, or uninstall the App to remove all locally stored data.</li>
+        <li><strong>Subscriptions</strong> — manage or cancel at any time through your app store account settings.</li>
+        <li><strong>Language and settings</strong> — change these at any time inside the App.</li>
+      </ul>
+      <p>Depending on where you live, you may have rights to access, correct, or delete personal data. Because the App keeps data on your device and we do not maintain accounts or user servers, most of these rights can be exercised directly on your device. For any request or assistance, please contact us using the address below.</p>
+    </section>
+
+    <section class="card" id="retention">
+      <div class="section-head"><span class="num">10</span><h2>Data Retention</h2></div>
+      <p>Game data is retained on your device for as long as the App is installed. We do not retain gameplay data on any server. Uninstalling the App removes all locally stored data. Subscription records are retained by the app store in accordance with its own policies.</p>
+    </section>
+
+    <section class="card" id="children">
+      <div class="section-head"><span class="num">11</span><h2>Children's Privacy</h2></div>
+      <p>The App is a general-audience simulation game and is not directed to children under 13 (or under 16 in certain regions). We do not knowingly collect personal data from children. If you believe a child has provided personal data in connection with the App, please contact us and we will address the concern.</p>
+    </section>
+
+    <section class="card" id="regional">
+      <div class="section-head"><span class="num">12</span><h2>Regional Privacy Rights</h2></div>
+      <p>If you are in the European Economic Area, the United Kingdom, California, or another region with comprehensive privacy laws, you may have rights regarding access, correction, deletion, portability, and objection to certain data processing. Because the App processes data locally on your device and we do not maintain user accounts or servers, these rights are primarily exercised through your device and your app store account. For questions, contact us.</p>
+    </section>
+
+    <section class="card" id="changes">
+      <div class="section-head"><span class="num">13</span><h2>Changes to This Policy</h2></div>
+      <p>We may update this Privacy Policy from time to time to reflect changes to the App or to meet legal requirements. Any updates will be reflected in this document and in the App's store listing.</p>
+    </section>
+
+    <section class="card" id="contact">
+      <div class="section-head"><span class="num">14</span><h2>Contact Us</h2></div>
+      <p>If you have questions or concerns about this Privacy Policy or the App's privacy practices, please get in touch with us.</p>
+      <p>Email: <a class="mail" href="mailto:2624920001@qq.com">2624920001@qq.com</a></p>
+    </section>
+
+  </main>
+
+  <footer>
+    Pixel Valley Story — Privacy Policy
+  </footer>
+
+</body>
+</html>
